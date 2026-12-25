@@ -65,8 +65,7 @@ This project was created as a practical exercise in front-end web development, w
 
 **Mia**
 
-Computer Engineering Student  
-Interested in Front-End Development
+Computer Engineering Student 
 
 ---
 
