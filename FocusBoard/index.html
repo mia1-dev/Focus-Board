@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FocusBoard | Task Manager</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">F</div>
+                <span>FocusBoard</span>
+            </div>
+
+            <div class="sidebar-label">MENU</div>
+
+            
+            <nav class="navigation">
+
+                <a href="#" class="nav-link active" data-page="dashboard">
+                    <span class="nav-icon">▦</span>
+                    Dashboard
+                </a>
+
+                <a href="#" class="nav-link" data-page="my-tasks">
+                    <span class="nav-icon">☷</span>
+                    My Tasks
+                </a>
+
+                <a href="#" class="nav-link" data-page="completed">
+                    <span class="nav-icon">✓</span>
+                    Completed
+                </a>
+
+            </nav>
+
+
+            <div class="sidebar-bottom">
+
+                <div class="sidebar-tip">
+                    <div class="tip-icon">✦</div>
+                    <h3>Stay focused</h3>
+                    <p>Small steps every day lead to big results.</p>
+                </div>
+
+                <div class="profile">
+
+                    <div class="avatar">M</div>
+
+                    <div class="profile-info">
+                        <h4>Mia</h4>
+                        <p>Personal workspace</p>
+                    </div>
+
+                    <span class="profile-menu">···</span>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div class="page-heading">
+                    <p class="breadcrumb">Workspace / Overview</p>
+                    <h1>Dashboard</h1>
+                    <p class="welcome-text">
+                        Welcome back! Here's your productivity overview.
+                    </p>
+                </div>
+
+                <button class="add-task-btn" id="addTaskBtn">
+                    <span>+</span>
+                    Add New Task
+                </button>
+
+            </header>
+
+
+            <!-- STATISTICS -->
+            <section class="stats-container">
+
+                <article class="stat-card">
+
+                    <div class="stat-top">
+                        <span>Total Tasks</span>
+                        <span class="stat-icon">▤</span>
+                    </div>
+
+                    <h2 id="totalTasks">12</h2>
+
+                    <p class="stat-description">
+                        All your tasks in one place
+                    </p>
+
+                </article>
+
+
+                <article class="stat-card">
+
+                    <div class="stat-top">
+                        <span>Completed</span>
+                        <span class="stat-icon completed-icon">✓</span>
+                    </div>
+
+                    <h2 id="completedTasks">7</h2>
+
+                    <p class="stat-description">
+                        Tasks successfully finished
+                    </p>
+
+                </article>
+
+
+                <article class="stat-card">
+
+                    <div class="stat-top">
+                        <span>Pending</span>
+                        <span class="stat-icon pending-icon">◷</span>
+                    </div>
+
+                    <h2 id="pendingTasks">5</h2>
+
+                    <p class="stat-description">
+                        Tasks waiting for your attention
+                    </p>
+
+                </article>
+
+            </section>
+
+
+            <!-- TASKS SECTION -->
+            <section class="tasks-section">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>My Tasks</h2>
+                        <p>Keep track of your daily activities.</p>
+                    </div>
+
+                    <div class="search-box">
+                        <span>⌕</span>
+                        <input
+                            type="search"
+                            id="searchInput"
+                            placeholder="Search tasks..."
+                        >
+                    </div>
+
+                </div>
+
+
+                <!-- FILTERS -->
+                <div class="task-toolbar">
+
+                    <div class="task-filters">
+
+                        <button class="filter-btn active" data-filter="all">
+                            All Tasks
+                        </button>
+
+                        <button class="filter-btn" data-filter="pending">
+                            Pending
+                        </button>
+
+                        <button class="filter-btn" data-filter="completed">
+                            Completed
+                        </button>
+
+                    </div>
+
+                    <button class="sort-btn" id="sortBtn">
+                        ⇅ Sort by
+                    </button>
+
+                </div>
+
+
+                <!-- TASK LIST -->
+                <div class="task-list" id="taskList">
+
+                    <article class="task-card">
+
+                        <div class="task-checkbox"></div>
+
+                        <div class="task-content">
+
+                            <h3>Complete JavaScript practice</h3>
+
+                            <p>
+                                Practice DOM manipulation and event listeners.
+                            </p>
+
+                            <div class="task-meta">
+                                <span class="category">Learning</span>
+                                <span class="priority high">High Priority</span>
+                            </div>
+
+                        </div>
+
+                        <div class="task-date">
+                            Today
+                        </div>
+
+                    </article>
+
+
+                    <article class="task-card">
+
+                        <div class="task-checkbox"></div>
+
+                        <div class="task-content">
+
+                            <h3>Read 20 pages of a book</h3>
+
+                            <p>
+                                Continue reading the current book.
+                            </p>
+
+                            <div class="task-meta">
+                                <span class="category">Personal</span>
+                                <span class="priority medium">Medium Priority</span>
+                            </div>
+
+                        </div>
+
+                        <div class="task-date">
+                            Tomorrow
+                        </div>
+
+                    </article>
+
+
+                    <article class="task-card completed-task">
+
+                        <div class="task-checkbox checked">✓</div>
+
+                        <div class="task-content">
+
+                            <h3>Organize university notes</h3>
+
+                            <p>
+                                Review and organize this week's lectures.
+                            </p>
+
+                            <div class="task-meta">
+                                <span class="category">University</span>
+                                <span class="priority low">Low Priority</span>
+                            </div>
+
+                        </div>
+
+                        <div class="task-date">
+                            Yesterday
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="js/storage.js"></script>
+    <script src="js/tasks.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
